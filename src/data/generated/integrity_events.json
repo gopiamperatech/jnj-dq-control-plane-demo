@@ -1,0 +1,330 @@
+[
+  {
+    "date": "2025-12-21",
+    "region": "NE",
+    "therapy": "Oncology",
+    "brand": "Brand-A",
+    "signal": "ETL rerun + concept mapping update detected",
+    "severity": "high",
+    "details": [
+      "Job: omop_drug_exposure_transform reran (02:10 UTC)",
+      "payer_type null-rate jumped 4% → 36% (RWD mapping table)",
+      "drug_concept mapping version changed (v3.2 → v3.3)",
+      "Historical exposures reclassified into 'new start' bucket"
+    ]
+  },
+  {
+    "date": "2025-12-22",
+    "region": "NE",
+    "therapy": "Oncology",
+    "brand": "Brand-A",
+    "signal": "ETL rerun + concept mapping update detected",
+    "severity": "high",
+    "details": [
+      "Job: omop_drug_exposure_transform reran (02:10 UTC)",
+      "payer_type null-rate jumped 4% → 36% (RWD mapping table)",
+      "drug_concept mapping version changed (v3.2 → v3.3)",
+      "Historical exposures reclassified into 'new start' bucket"
+    ]
+  },
+  {
+    "date": "2025-12-23",
+    "region": "NE",
+    "therapy": "Oncology",
+    "brand": "Brand-A",
+    "signal": "ETL rerun + concept mapping update detected",
+    "severity": "high",
+    "details": [
+      "Job: omop_drug_exposure_transform reran (02:10 UTC)",
+      "payer_type null-rate jumped 4% → 36% (RWD mapping table)",
+      "drug_concept mapping version changed (v3.2 → v3.3)",
+      "Historical exposures reclassified into 'new start' bucket"
+    ]
+  },
+  {
+    "date": "2025-12-24",
+    "region": "NE",
+    "therapy": "Oncology",
+    "brand": "Brand-A",
+    "signal": "ETL rerun + concept mapping update detected",
+    "severity": "high",
+    "details": [
+      "Job: omop_drug_exposure_transform reran (02:10 UTC)",
+      "payer_type null-rate jumped 4% → 36% (RWD mapping table)",
+      "drug_concept mapping version changed (v3.2 → v3.3)",
+      "Historical exposures reclassified into 'new start' bucket"
+    ]
+  },
+  {
+    "date": "2025-12-25",
+    "region": "NE",
+    "therapy": "Oncology",
+    "brand": "Brand-A",
+    "signal": "ETL rerun + concept mapping update detected",
+    "severity": "high",
+    "details": [
+      "Job: omop_drug_exposure_transform reran (02:10 UTC)",
+      "payer_type null-rate jumped 4% → 36% (RWD mapping table)",
+      "drug_concept mapping version changed (v3.2 → v3.3)",
+      "Historical exposures reclassified into 'new start' bucket"
+    ]
+  },
+  {
+    "date": "2025-12-26",
+    "region": "NE",
+    "therapy": "Oncology",
+    "brand": "Brand-A",
+    "signal": "ETL rerun + concept mapping update detected",
+    "severity": "high",
+    "details": [
+      "Job: omop_drug_exposure_transform reran (02:10 UTC)",
+      "payer_type null-rate jumped 4% → 36% (RWD mapping table)",
+      "drug_concept mapping version changed (v3.2 → v3.3)",
+      "Historical exposures reclassified into 'new start' bucket"
+    ]
+  },
+  {
+    "date": "2025-12-27",
+    "region": "NE",
+    "therapy": "Oncology",
+    "brand": "Brand-A",
+    "signal": "ETL rerun + concept mapping update detected",
+    "severity": "high",
+    "details": [
+      "Job: omop_drug_exposure_transform reran (02:10 UTC)",
+      "payer_type null-rate jumped 4% → 36% (RWD mapping table)",
+      "drug_concept mapping version changed (v3.2 → v3.3)",
+      "Historical exposures reclassified into 'new start' bucket"
+    ]
+  },
+  {
+    "date": "2025-12-28",
+    "region": "NE",
+    "therapy": "Oncology",
+    "brand": "Brand-A",
+    "signal": "ETL rerun + concept mapping update detected",
+    "severity": "high",
+    "details": [
+      "Job: omop_drug_exposure_transform reran (02:10 UTC)",
+      "payer_type null-rate jumped 4% → 36% (RWD mapping table)",
+      "drug_concept mapping version changed (v3.2 → v3.3)",
+      "Historical exposures reclassified into 'new start' bucket"
+    ]
+  },
+  {
+    "date": "2026-01-11",
+    "region": "SW",
+    "therapy": "Cardio-Metabolic",
+    "brand": "Brand-C",
+    "signal": "Upstream schema change (new column)",
+    "severity": "medium",
+    "details": [
+      "Automated monitor flagged deviation from trailing baseline",
+      "Review lineage and confirm if change is expected"
+    ]
+  },
+  {
+    "date": "2025-12-09",
+    "region": "SE",
+    "therapy": "Cardio-Metabolic",
+    "brand": "Brand-B",
+    "signal": "Upstream schema change (new column)",
+    "severity": "medium",
+    "details": [
+      "Automated monitor flagged deviation from trailing baseline",
+      "Review lineage and confirm if change is expected"
+    ]
+  },
+  {
+    "date": "2025-11-25",
+    "region": "MW",
+    "therapy": "Oncology",
+    "brand": "Brand-A",
+    "signal": "Upstream schema change (new column)",
+    "severity": "medium",
+    "details": [
+      "Automated monitor flagged deviation from trailing baseline",
+      "Review lineage and confirm if change is expected"
+    ]
+  },
+  {
+    "date": "2026-01-12",
+    "region": "W",
+    "therapy": "Immunology",
+    "brand": "Brand-C",
+    "signal": "Upstream schema change (new column)",
+    "severity": "low",
+    "details": [
+      "Automated monitor flagged deviation from trailing baseline",
+      "Review lineage and confirm if change is expected"
+    ]
+  },
+  {
+    "date": "2025-12-28",
+    "region": "SE",
+    "therapy": "Oncology",
+    "brand": "Brand-A",
+    "signal": "Spike in null-rate for payer_type",
+    "severity": "medium",
+    "details": [
+      "Automated monitor flagged deviation from trailing baseline",
+      "Review lineage and confirm if change is expected"
+    ]
+  },
+  {
+    "date": "2025-11-13",
+    "region": "MW",
+    "therapy": "Cardio-Metabolic",
+    "brand": "Brand-C",
+    "signal": "Duplicate person_id detected above threshold",
+    "severity": "medium",
+    "details": [
+      "Automated monitor flagged deviation from trailing baseline",
+      "Review lineage and confirm if change is expected"
+    ]
+  },
+  {
+    "date": "2026-01-24",
+    "region": "SE",
+    "therapy": "Oncology",
+    "brand": "Brand-C",
+    "signal": "Duplicate person_id detected above threshold",
+    "severity": "low",
+    "details": [
+      "Automated monitor flagged deviation from trailing baseline",
+      "Review lineage and confirm if change is expected"
+    ]
+  },
+  {
+    "date": "2026-01-01",
+    "region": "W",
+    "therapy": "Oncology",
+    "brand": "Brand-A",
+    "signal": "Late-arriving claims backfill",
+    "severity": "medium",
+    "details": [
+      "Automated monitor flagged deviation from trailing baseline",
+      "Review lineage and confirm if change is expected"
+    ]
+  },
+  {
+    "date": "2025-12-24",
+    "region": "SW",
+    "therapy": "Oncology",
+    "brand": "Brand-B",
+    "signal": "Spike in null-rate for payer_type",
+    "severity": "medium",
+    "details": [
+      "Automated monitor flagged deviation from trailing baseline",
+      "Review lineage and confirm if change is expected"
+    ]
+  },
+  {
+    "date": "2026-01-09",
+    "region": "MW",
+    "therapy": "Immunology",
+    "brand": "Brand-B",
+    "signal": "Spike in null-rate for payer_type",
+    "severity": "low",
+    "details": [
+      "Automated monitor flagged deviation from trailing baseline",
+      "Review lineage and confirm if change is expected"
+    ]
+  },
+  {
+    "date": "2025-11-19",
+    "region": "MW",
+    "therapy": "Oncology",
+    "brand": "Brand-A",
+    "signal": "Late-arriving claims backfill",
+    "severity": "low",
+    "details": [
+      "Automated monitor flagged deviation from trailing baseline",
+      "Review lineage and confirm if change is expected"
+    ]
+  },
+  {
+    "date": "2026-01-22",
+    "region": "SE",
+    "therapy": "Immunology",
+    "brand": "Brand-A",
+    "signal": "Spike in null-rate for payer_type",
+    "severity": "medium",
+    "details": [
+      "Automated monitor flagged deviation from trailing baseline",
+      "Review lineage and confirm if change is expected"
+    ]
+  },
+  {
+    "date": "2025-12-19",
+    "region": "SE",
+    "therapy": "Cardio-Metabolic",
+    "brand": "Brand-A",
+    "signal": "Upstream schema change (new column)",
+    "severity": "low",
+    "details": [
+      "Automated monitor flagged deviation from trailing baseline",
+      "Review lineage and confirm if change is expected"
+    ]
+  },
+  {
+    "date": "2025-12-09",
+    "region": "SW",
+    "therapy": "Cardio-Metabolic",
+    "brand": "Brand-C",
+    "signal": "Late-arriving claims backfill",
+    "severity": "medium",
+    "details": [
+      "Automated monitor flagged deviation from trailing baseline",
+      "Review lineage and confirm if change is expected"
+    ]
+  },
+  {
+    "date": "2026-01-14",
+    "region": "SW",
+    "therapy": "Oncology",
+    "brand": "Brand-A",
+    "signal": "Late-arriving claims backfill",
+    "severity": "medium",
+    "details": [
+      "Automated monitor flagged deviation from trailing baseline",
+      "Review lineage and confirm if change is expected"
+    ]
+  },
+  {
+    "date": "2026-01-01",
+    "region": "W",
+    "therapy": "Cardio-Metabolic",
+    "brand": "Brand-C",
+    "signal": "Spike in null-rate for payer_type",
+    "severity": "low",
+    "details": [
+      "Automated monitor flagged deviation from trailing baseline",
+      "Review lineage and confirm if change is expected"
+    ]
+  },
+  {
+    "date": "2025-11-14",
+    "region": "SE",
+    "therapy": "Cardio-Metabolic",
+    "brand": "Brand-A",
+    "signal": "Spike in null-rate for payer_type",
+    "severity": "low",
+    "details": [
+      "Automated monitor flagged deviation from trailing baseline",
+      "Review lineage and confirm if change is expected"
+    ]
+  },
+  {
+    "date": "2026-01-14",
+    "region": "MW",
+    "therapy": "Oncology",
+    "brand": "Brand-B",
+    "signal": "Duplicate person_id detected above threshold",
+    "severity": "low",
+    "details": [
+      "Automated monitor flagged deviation from trailing baseline",
+      "Review lineage and confirm if change is expected"
+    ]
+  }
+]

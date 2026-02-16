@@ -1,0 +1,34 @@
+{
+  "metric": "Patient Starts (Oncology)",
+  "semantic_definition": "Count of distinct persons with a first qualifying Oncology drug exposure in the last 30 days, deduped by person_id and normalized by concept mappings.",
+  "upstream_datasets": [
+    "OMOP: person",
+    "OMOP: drug_exposure",
+    "OMOP: condition_occurrence",
+    "RWD: payer_mapping",
+    "RWD: claims"
+  ],
+  "jobs": [
+    {
+      "name": "omop_extract_load",
+      "schedule": "Daily 01:00 UTC",
+      "last_run": "2026-01-28 01:05 UTC"
+    },
+    {
+      "name": "omop_drug_exposure_transform",
+      "schedule": "Daily 02:00 UTC",
+      "last_run": "2026-01-28 02:10 UTC (rerun)"
+    },
+    {
+      "name": "semantic_metric_publish",
+      "schedule": "Daily 03:00 UTC",
+      "last_run": "2026-01-28 03:02 UTC"
+    }
+  ],
+  "owner": {
+    "team": "Enterprise Data Platform",
+    "email": "data-platform@jnj.example"
+  },
+  "sla": "T+1 by 06:00 UTC",
+  "last_refresh": "2026-01-28 03:02 UTC"
+}

@@ -1,0 +1,33 @@
+[
+  {
+    "id": "A-SE-Cardio-Metabolic-Brand-C-2025-12-10",
+    "date": "2025-12-10",
+    "domain": "Clinical (OMOP)",
+    "metric": "Patient Starts (Clinical)",
+    "region": "SE",
+    "therapy": "Cardio-Metabolic",
+    "brand": "Brand-C",
+    "score": 70,
+    "z": 3.35,
+    "verdict": "Likely Real",
+    "evidence": [
+      "Clinical starts z-score=3.35 (trail-28d)",
+      "Clinical vs RWD delta=25.5%",
+      "Supply fill rate stable at 97.1%"
+    ],
+    "likely_causes": [
+      {
+        "label": "Late-arriving backfill / ETL rerun",
+        "confidence": 42
+      },
+      {
+        "label": "Concept / mapping change",
+        "confidence": 35
+      },
+      {
+        "label": "True demand shift",
+        "confidence": 41
+      }
+    ]
+  }
+]

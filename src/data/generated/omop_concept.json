@@ -1,0 +1,34 @@
+[
+  {
+    "concept_id": 111111,
+    "concept_name": "Oncology diagnosis"
+  },
+  {
+    "concept_id": 222222,
+    "concept_name": "Immunology diagnosis"
+  },
+  {
+    "concept_id": 333333,
+    "concept_name": "Cardio-Metabolic diagnosis"
+  },
+  {
+    "concept_id": 444444,
+    "concept_name": "Brand-A drug"
+  },
+  {
+    "concept_id": 555555,
+    "concept_name": "Brand-B drug"
+  },
+  {
+    "concept_id": 666666,
+    "concept_name": "Brand-C drug"
+  },
+  {
+    "concept_id": 777777,
+    "concept_name": "HbA1c measurement"
+  },
+  {
+    "concept_id": 888888,
+    "concept_name": "LDL measurement"
+  }
+]
