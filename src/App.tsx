@@ -261,19 +261,19 @@ function Snapshot({
           label="Commercial NRx (7d)"
           value={kpis.nrx.toLocaleString()}
           delta={`${(kpis.nrxDelta * 100).toFixed(1)}% vs prior 7d`}
-          tone={kpis.nrxDelta > 0.08 ? "good" : "default"}
+          tone={kpis.nrxDelta > 0.08 ? "good" : undefined}
         />
         <Kpi
           label="RWD Claims (7d)"
           value={kpis.claims.toLocaleString()}
           delta={`${(kpis.claimsDelta * 100).toFixed(1)}% vs prior 7d`}
-          tone={kpis.claimsDelta < 0.03 && kpis.clinicalDelta > 0.1 ? "warn" : "default"}
+          tone={kpis.claimsDelta < 0.03 && kpis.clinicalDelta > 0.1 ? "warn" : undefined}
         />
         <Kpi
           label="Supply Fill Rate (avg)"
           value={formatPct01(kpis.fill)}
           delta={`${(kpis.fillDelta * 100).toFixed(1)}% vs prior`}
-          tone={Math.abs(kpis.fillDelta) < 0.01 ? "good" : "default"}
+          tone={Math.abs(kpis.fillDelta) < 0.01 ? "good" : undefined}
         />
       </div>
 
